@@ -1,0 +1,16 @@
+ComfyKitchen-derived Video LoD attention components
+
+The source files in this directory are modified adaptations of ComfyKitchen:
+
+ComfyKitchen
+Copyright (c) 2025 Comfy Org. All rights reserved.
+Apache License, Version 2.0
+https://github.com/Comfy-Org/comfy-kitchen/tree/e9ea99cf2f0af1d0c49c04690d4153a91c2b8668
+
+layout.cuh adapts the attention layout and INT8 tile arithmetic;
+numeric.cuh adapts its tile arithmetic for the FP8 and INT8 reader;
+exact_reader.cu adapts the exact-attention kernel for routed Video LoD pages;
+vtranspose.cuh adapts the quantized V transpose for indexed pages.
+These files retain upstream copyright notices and mark their modifications.
+
+The repository-wide Apache-2.0 license is in ../../../../../../LICENSE.
